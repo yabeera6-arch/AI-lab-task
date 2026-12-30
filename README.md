@@ -22,3 +22,4 @@ This lab covers EDA and data preprocessing using Python in Google Colab.
 **Files:** Lab10.ipynb, Original CSV, Processed CSV.
 # AI Lab 11
 Machine Learning using Linear Regression: Data Splitting, Model Training, Evaluation, Prediction, and Model Saving using Joblib.
+**AI Lab 12**: A Flask-based Student Performance Prediction Web App using a trained Linear Regression model.
