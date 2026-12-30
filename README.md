@@ -23,3 +23,7 @@ This lab covers EDA and data preprocessing using Python in Google Colab.
 # AI Lab 11
 Machine Learning using Linear Regression: Data Splitting, Model Training, Evaluation, Prediction, and Model Saving using Joblib.
 **AI Lab 12**: A Flask-based Student Performance Prediction Web App using a trained Linear Regression model.
+# AI Lab 13 – Titanic Survival Prediction
+This project focuses on revising the Machine Learning workflow using the Titanic dataset from Kaggle. It includes data loading, exploratory data analysis (EDA), data preprocessing, handling missing values, and training four Machine Learning models: Logistic Regression, Decision Tree, Random Forest, and SVM.
+
+The Decision Tree model was selected with 81.56% accuracy (tied with Random Forest and SVM). A Flask web application was also developed to predict passenger survival using input features. The project uses Python, Pandas, NumPy, Scikit-learn, Flask, and Joblib.
